@@ -58,8 +58,9 @@ export const functions = [
         function: getLocation,
         parameters: {
             type: "object",
-            description: "Get the user's current location",
-            properties: {}
+            description: "Get the user's current location based on their IP address",
+            properties: {},
+            required: []
         }
     },
 ]
